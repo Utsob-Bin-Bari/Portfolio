@@ -8,18 +8,47 @@ const easeInOutQuad = (x) =>
 
 let stopActiveScroll = () => {};
 
-const scrollToId = (id) => {
+const HASH_FOR_ID = {
+  portfolio: "projects",
+  CP: "contest",
+  DSA: "dsa",
+  otherSkills: "other-skills",
+};
+
+const ID_FOR_HASH = Object.fromEntries(
+  Object.entries(HASH_FOR_ID).map(([id, hash]) => [hash, id])
+);
+ID_FOR_HASH.home = "Navbar";
+
+export const idFromHash = (hash) => {
+  const name = decodeURIComponent(hash.replace(/^#/, ""));
+  return ID_FOR_HASH[name] || name;
+};
+
+const showInAddressBar = (id) => {
+  const { pathname, search } = window.location;
+  const hash = id === "Navbar" ? "" : `#${HASH_FOR_ID[id] || id}`;
+  window.history.replaceState(null, "", `${pathname}${search}${hash}`);
+};
+
+const pageTop = (element) => {
+  let top = 0;
+  for (let node = element; node; node = node.offsetParent) top += node.offsetTop;
+  return top;
+};
+
+export const scrollToId = (id, { instant = false } = {}) => {
   const target = document.getElementById(id);
   if (!target) return;
   stopActiveScroll();
 
   const startY = window.scrollY;
   const endY = Math.min(
-    target.getBoundingClientRect().top + startY,
+    pageTop(target),
     document.documentElement.scrollHeight - window.innerHeight
   );
 
-  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  if (instant || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
     window.scrollTo(0, endY);
     return;
   }
@@ -46,10 +75,11 @@ const scrollToId = (id) => {
 
 const ScrollLink = ({ to, children }) => (
   <a
-    href={`#${to}`}
+    href={`#${HASH_FOR_ID[to] || to}`}
     className="scroll-link"
     onClick={(e) => {
       e.preventDefault();
+      showInAddressBar(to);
       scrollToId(to);
     }}
   >

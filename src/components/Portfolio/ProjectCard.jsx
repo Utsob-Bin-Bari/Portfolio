@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Pagination } from "swiper/modules";
 import "swiper/css";
@@ -31,12 +31,36 @@ const Shot = ({ src, index, name, darkMode }) => {
   );
 };
 
+const CopyLink = ({ slug }) => {
+  const [copied, setCopied] = useState(false);
+
+  useEffect(() => {
+    if (!copied) return;
+    const timer = setTimeout(() => setCopied(false), 2000);
+    return () => clearTimeout(timer);
+  }, [copied]);
+
+  const copy = () => {
+    const { origin, pathname } = window.location;
+    const url = `${origin}${pathname}#${slug}`;
+    const fallback = () => window.prompt("Copy this link", url);
+    if (!navigator.clipboard) return fallback();
+    navigator.clipboard.writeText(url).then(() => setCopied(true), fallback);
+  };
+
+  return (
+    <button type="button" className="pj-copy" onClick={copy}>
+      {copied ? "Copied" : "Copy link"}
+    </button>
+  );
+};
+
 const ProjectCard = ({ project, darkMode }) => {
-  const { name, tagline, company, status, shots, stack, points, links } =
+  const { name, slug, tagline, company, status, shots, stack, points, links } =
     project;
 
   return (
-    <div className="pj-card">
+    <div className="pj-card" id={slug}>
       <div className="pj-shots">
         {shots.length > 1 ? (
           <Swiper
@@ -70,6 +94,7 @@ const ProjectCard = ({ project, darkMode }) => {
         <div className="pj-head">
           <span className="pj-name">{name}</span>
           <span className="pj-status">{status}</span>
+          <CopyLink slug={slug} />
         </div>
         <span className="pj-tagline" style={{ color: darkMode ? "white" : "" }}>
           {tagline}

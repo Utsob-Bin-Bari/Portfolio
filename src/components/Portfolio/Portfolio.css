@@ -143,6 +143,24 @@
   white-space: nowrap;
 }
 
+.pj-copy {
+  margin-left: auto;
+  color: var(--orange);
+  background: transparent;
+  border: 1px solid var(--orange);
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 0.25rem 0.7rem;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.pj-copy:hover {
+  color: white;
+  background: var(--orange);
+}
+
 .pj-tagline {
   color: var(--black);
   font-size: 1.05rem;

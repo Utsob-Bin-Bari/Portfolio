@@ -109,6 +109,21 @@ Change the height in one place (`--shot-h`, including the mobile override) and b
 - The two orbit rings in `Skills.css` and `Tools.css` position children by `:nth-child(1)`…`(9)`.
   Keep both lists at exactly nine entries, or add new coordinates first.
 
+## Shareable Links
+
+Every link below opens the page scrolled to that part. The menu also updates the address bar as you click, and each project card has a **Copy link** button.
+
+| Part | Link |
+|---|---|
+| Expertise | `https://utsobbinbariportfolio.netlify.app/#expertise` |
+| Work history | `/#work`, and per job: `/#tulip-tech`, `/#scaledex`, `/#vista-systech` |
+| Projects | `/#projects`, and per project: `/#sonalipay`, `/#conected`, `/#corrigan-sports`, `/#taraa`, `/#evocart` |
+| Skills, tools | `/#skills`, `/#other-skills`, `/#tools` |
+| DSA, contests | `/#dsa`, `/#contest` |
+| Education, contact | `/#education`, `/#contact` |
+
+The sections load after the page opens, so `src/components/HashScroll/HashScroll.jsx` waits for the target and keeps it aligned while images load. Friendly names (`projects`, `contest`, `dsa`, `other-skills`, `home`) map to the real ids in `src/components/ScrollLink/ScrollLink.jsx`. A new project gets its link from its `slug` in `Portfolio.jsx`.
+
 ## Contact Form Setup
 
 The form sends mail through [EmailJS](https://www.emailjs.com) — no backend required.
