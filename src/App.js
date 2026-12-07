@@ -1,5 +1,6 @@
 import Navbar from "./components/Navbar/Navbar";
 import Intro from "./components/Intro/Intro";
+import HashScroll from "./components/HashScroll/HashScroll";
 import "./App.css";
 import { Component, useContext, Suspense, lazy } from "react";
 import { themeContext } from "./Context";
@@ -69,6 +70,7 @@ function App() {
             <Section />
           </SectionBoundary>
         ))}
+        <HashScroll />
       </Suspense>
     </div>
   );

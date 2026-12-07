@@ -16,7 +16,7 @@ const Education = () => {
       review1:
         "Bachelor of Science",
       review2:
-       " Material & Metallurgical Engineering (MME)",
+       "Materials & Metallurgical Engineering (MME)",
       review3:
         "Bangladesh University of Engineering and Technology (BUET)",
     },
@@ -25,9 +25,9 @@ const Education = () => {
       review1:
         "Higher Secondary Certificate (HSC)",
       review2:
-        "Board Schoolership (2017)",
+        "Board Scholarship (2017)",
       review3:
-        "Govt. Azizul Hoque College",
+        "Govt. Azizul Haque College",
     },
     {
       img: Biam,

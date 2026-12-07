@@ -5,9 +5,10 @@ import { m } from "framer-motion";
 
 const roles = [
   {
+    id: "tulip-tech",
     company: "Tulip-Tech",
     title: "Software Engineer — Mobile Team",
-    period: "December 2025 — Present",
+    period: "December 2025 – Present",
     summary:
       "Own mobile applications through the full delivery cycle — design implementation, development, performance optimisation, store deployment and CI/CD with Expo EAS. Also responsible for new mobile project bootstrap and release pipelines across the company's projects.",
     points: [
@@ -18,9 +19,10 @@ const roles = [
     ],
   },
   {
+    id: "scaledex",
     company: "Scaledex — a concern of Fiber@Home",
     title: "Full Stack React Native Developer",
-    period: "June 2025 — December 2025",
+    period: "June 2025 – December 2025",
     summary:
       "Led end-to-end development of Taraa, an AI-first education application featuring real-time video sessions, AI-powered chat and integrated in-app payments.",
     points: [
@@ -31,9 +33,10 @@ const roles = [
     ],
   },
   {
+    id: "vista-systech",
     company: "Vista Systech",
     title: "React Native Developer",
-    period: "February 2025 — May 2025",
+    period: "February 2025 – May 2025",
     summary:
       "Built Evocart, a multi-retailer e-commerce application on the React Native bare workflow with TypeScript.",
     points: [
@@ -60,6 +63,7 @@ const Work = () => {
         {roles.map((role, index) => (
           <m.div
             className="wk-item"
+            id={role.id}
             key={role.company}
             initial={{ opacity: 0, y: 40 }}
             whileInView={{ opacity: 1, y: 0 }}

@@ -16,7 +16,7 @@ import ScrollLink from "../ScrollLink/ScrollLink";
 const tools = [
   { img: visualStudio, alt: "VS Code" },
   { img: androidStudio, alt: "Android Studio" },
-  { img: xCode, alt: "XCode" },
+  { img: xCode, alt: "Xcode" },
   { img: expo, alt: "Expo EAS" },
   { img: firebase, alt: "Firebase" },
   { img: postman, alt: "Postman" },
@@ -40,7 +40,7 @@ const Tools = () => {
           <span>
             IDE and Editors - Visual Studio Code, Cursor, Claude Code
             <br />
-            Simulator and Emulator - XCode &amp; Android Studio
+            Simulator and Emulator - Xcode &amp; Android Studio
             <br />
             Build and Release - Expo EAS (Build / Submit / Update), GitHub Actions, Play Console, App Store Connect
             <br />
@@ -48,7 +48,7 @@ const Tools = () => {
             <br />
             Testing Tools - Postman &amp; Insomnia
             <br />
-            Version Control - Git &amp; Source Tree
+            Version Control - Git &amp; Sourcetree
             <br/>
             <br/>
           </span>

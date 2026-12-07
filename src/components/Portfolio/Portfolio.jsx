@@ -84,7 +84,7 @@ const projects = [
     slug: "taraa",
     tagline: "AI-First EduTech",
     company: "Scaledex — a concern of Fiber@Home",
-    status: "Delivered",
+    status: "Live on Android",
     shots: [taraa1, taraa2, taraa3],
     stack: ["React Native", "Expo", "100ms SDK", "Socket.io"],
     points: [
@@ -92,7 +92,12 @@ const projects = [
       "100ms SDK for real-time video sessions with custom interactive whiteboard functionality.",
       "Socket.io for real-time messaging and data synchronisation, plus AI-driven personalised study plans.",
     ],
-    links: [],
+    links: [
+      {
+        label: "Google Play",
+        url: "https://play.google.com/store/apps/details?id=com.taraaaitechnology.taraa",
+      },
+    ],
   },
   {
     name: "Evocart",
