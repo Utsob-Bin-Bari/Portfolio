@@ -18,6 +18,7 @@
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build && node scripts/prerender.js",
+    "cv": "node scripts/cv.js",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },

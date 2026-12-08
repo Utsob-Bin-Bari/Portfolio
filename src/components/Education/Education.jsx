@@ -14,7 +14,7 @@ const Education = () => {
     {
       img: Buet,
       review1:
-        "Bachelor of Science",
+        "Bachelor of Science (2018 – 2023)",
       review2:
        "Materials & Metallurgical Engineering (MME)",
       review3:
@@ -23,9 +23,9 @@ const Education = () => {
     {
       img: Ahc,
       review1:
-        "Higher Secondary Certificate (HSC)",
+        "Higher Secondary Certificate (2015 – 2017)",
       review2:
-        "Board Scholarship (2017)",
+        "Board Scholarship",
       review3:
         "Govt. Azizul Haque College",
     },

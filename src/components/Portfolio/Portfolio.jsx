@@ -29,9 +29,10 @@ const projects = [
     shots: [sonalipay1, sonalipay2, sonalipay3],
     stack: ["React Native", "Expo", "TypeScript", "Reanimated"],
     points: [
-      "Full ground-up rebuild of a live production application serving 50,000+ active users, preserving continuity under financial-services constraints.",
-      "Banking-grade session security — access tokens held in memory only, a startup gate blocking jailbroken and rooted devices, screen-capture guard, biometric unlock and remote device revocation.",
-      "Tiered KYC with document capture and liveness detection, and 8-language internationalisation with per-script font resolution.",
+      "Ground-up rebuild of a live remittance app with 20,000+ users in the UK, replacing a drawer-based app with recurring Android crashes; launching across the UK and six EEA countries once European compliance sign-off completes.",
+      "5–10 builds a week to separate QA and UAT groups, each with its own environment, through automated EAS Workflows.",
+      "Banking-grade session security — access tokens held in memory only, Play Integrity and App Attest on every sign-in, a startup gate blocking jailbroken and rooted devices, biometric unlock and remote device revocation.",
+      "Automated e-KYC with document capture and liveness detection, faster payouts to Bangladesh over NPSB through a partner bank, and 8-language internationalisation with per-script font resolution.",
     ],
     links: [],
   },

@@ -7,7 +7,7 @@ const roles = [
   {
     id: "tulip-tech",
     company: "Tulip-Tech",
-    title: "Software Engineer — Mobile Team",
+    title: "Software Engineer (React Native)",
     period: "December 2025 – Present",
     summary:
       "Own mobile applications through the full delivery cycle — design implementation, development, performance optimisation, store deployment and CI/CD with Expo EAS. Also responsible for new mobile project bootstrap and release pipelines across the company's projects.",
@@ -15,7 +15,7 @@ const roles = [
       "Delivered two applications to production across both iOS and Android.",
       "Standardised EAS Build, Submit and OTA workflows, environment and build profiles, and release automation so new apps start from a deployable baseline.",
       "Serve as the team's reference for design, animation and motion work.",
-      "Rebuilding a live remittance application serving 50,000+ active users under financial-services constraints.",
+      "Rebuilding a live remittance application with 20,000+ users in the UK for launch across seven European countries, shipping 5–10 builds a week to separate QA and UAT groups through automated EAS Workflows.",
     ],
   },
   {
