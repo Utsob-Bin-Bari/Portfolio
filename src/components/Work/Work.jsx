@@ -12,7 +12,7 @@ const roles = [
     summary:
       "Own mobile applications through the full delivery cycle — design implementation, development, performance optimisation, store deployment and CI/CD with Expo EAS. Also responsible for new mobile project bootstrap and release pipelines across the company's projects.",
     points: [
-      "Delivered two applications to production across both iOS and Android.",
+      "Delivered Conected (iOS & Android) and Corrigan Sports (iOS) to production.",
       "Standardised EAS Build, Submit and OTA workflows, environment and build profiles, and release automation so new apps start from a deployable baseline.",
       "Serve as the team's reference for design, animation and motion work.",
       "Rebuilding a live remittance application with 20,000+ users in the UK for launch across seven European countries, shipping 5–10 builds a week to separate QA and UAT groups through automated EAS Workflows.",
@@ -30,6 +30,7 @@ const roles = [
       "Built token-by-token streaming of model responses with client-side buffering, ordering and paced incremental rendering.",
       "Integrated the 100ms SDK for real-time video sessions with a custom interactive whiteboard.",
       "Independently managed the complete mobile lifecycle from conception to production deployment.",
+      "Full-stack R&D: an in-house audio and video calling prototype over WebRTC (react-native-webrtc, Firebase Firestore).",
     ],
   },
   {
@@ -44,6 +45,17 @@ const roles = [
       "Implemented the Meta Graph API for unified Facebook, Instagram and WhatsApp business integrations.",
       "Delivered OAuth authentication across Facebook, Instagram, LinkedIn and Google.",
       "Coordinated RESTful API design with the backend team and worked directly with designers and stakeholders.",
+    ],
+  },
+  {
+    id: "educell",
+    company: "Educell — an edtech startup",
+    title: "Co-founder",
+    period: "2023 – 2024",
+    summary:
+      "Co-founded an edtech platform where students find teachers, get per-question answers from human teachers and buy study material: React Native app, React web and a Spring Boot, later Express, backend.",
+    points: [
+      "Wound down when AI tutoring made paid human answers uneconomical.",
     ],
   },
 ];

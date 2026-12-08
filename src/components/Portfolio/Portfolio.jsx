@@ -29,10 +29,11 @@ const projects = [
     shots: [sonalipay1, sonalipay2, sonalipay3],
     stack: ["React Native", "Expo", "TypeScript", "Reanimated"],
     points: [
-      "Ground-up rebuild of a live remittance app with 20,000+ users in the UK, replacing a drawer-based app with recurring Android crashes; launching across the UK and six EEA countries once European compliance sign-off completes.",
+      "Ground-up rebuild of a live remittance app with 20,000+ users in the UK, replacing the legacy app; launching across the UK and six EEA countries.",
       "5–10 builds a week to separate QA and UAT groups, each with its own environment, through automated EAS Workflows.",
-      "Banking-grade session security — access tokens held in memory only, Play Integrity and App Attest on every sign-in, a startup gate blocking jailbroken and rooted devices, biometric unlock and remote device revocation.",
-      "Automated e-KYC with document capture and liveness detection, faster payouts to Bangladesh over NPSB through a partner bank, and 8-language internationalisation with per-script font resolution.",
+      "Moved the mobile test suite from Jest to Vitest — 400+ test files with React Native Testing Library; consent-gated Firebase Analytics and PII-free Crashlytics crash reports.",
+      "Hardened session security — device attestation (App Attest / Play Integrity), rooted and jailbroken-device gating, biometric unlock and remote device revocation.",
+      "Automated e-KYC with document capture and liveness detection, faster payouts to Bangladesh over NPSB, and 8-language internationalisation with per-script font resolution.",
     ],
     links: [],
   },
@@ -125,7 +126,7 @@ const Portfolio = () => {
     <div className="portfolio" id="portfolio">
       <div className="pj-heading">
         <span style={{ color: darkMode ? "white" : "" }}>Applications I have</span>
-        <span>Shipped</span>
+        <span>Built</span>
       </div>
 
       <div className="pj-list">
