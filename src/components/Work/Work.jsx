@@ -15,14 +15,14 @@ const roles = [
       "Delivered Conected (iOS & Android) and Corrigan Sports (iOS) to production.",
       "Standardised EAS Build, Submit and OTA workflows, environment and build profiles, and release automation so new apps start from a deployable baseline.",
       "Serve as the team's reference for design, animation and motion work.",
-      "Rebuilding a UK remittance app whose current version serves 20,000+ users, for launch across the UK and six EEA countries; shipping 5–10 builds a week to separate QA and UAT groups through automated EAS Workflows.",
+      "Rebuilding a UK remittance app whose current version serves about 20,000 users, for launch across the UK and six EEA countries; shipping 5–10 builds a week to separate QA and UAT groups through automated EAS Workflows.",
     ],
   },
   {
     id: "scaledex",
     company: "Scaledex (Fiber@Home)",
     title: "Full Stack React Native Developer",
-    period: "June 2025 – December 2025",
+    period: "June 2025 – November 2025",
     summary:
       "Led end-to-end development of Taraa, an AI-first education application featuring real-time video sessions, AI-powered chat and integrated in-app payments.",
     points: [
@@ -30,7 +30,7 @@ const roles = [
       "Built token-by-token streaming of model responses with client-side buffering, ordering and paced incremental rendering.",
       "Integrated the 100ms SDK for real-time video sessions with a custom interactive whiteboard.",
       "Independently managed the complete mobile lifecycle from conception to production deployment.",
-      "Full-stack R&D: an in-house audio and video calling prototype over WebRTC (react-native-webrtc, Firebase Firestore).",
+      "Full-stack R&D: evaluated WebRTC against the 100ms SDK for in-house calling: built an audio and video calling prototype (react-native-webrtc, Firebase Firestore); the team chose to stay on 100ms.",
     ],
   },
   {
@@ -51,7 +51,7 @@ const roles = [
     id: "educell",
     company: "Educell (edtech startup)",
     title: "Co-founder",
-    period: "2023 – 2024",
+    period: "2023 – 2024 · part-time, then full-time",
     summary:
       "Co-founded an edtech platform where students find teachers, get per-question answers from human teachers and buy study material: React Native app, React web and a Spring Boot, later Express, backend.",
     points: [

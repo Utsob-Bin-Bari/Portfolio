@@ -18,7 +18,7 @@ const Experience = () => {
         <span>Since 2025</span>
       </div>
       <div className="achievement">
-        <div className="circle" style={{color: darkMode?'var(--orange)':''}}>20K+</div>
+        <div className="circle" style={{color: darkMode?'var(--orange)':''}}>~20K</div>
         <span  style={{color: darkMode?'white':''}}>UK Users of the App </span>
         <span>I'm Rebuilding</span>
       </div>
