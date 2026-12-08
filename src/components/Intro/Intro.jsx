@@ -49,7 +49,7 @@ const Intro = () => {
           <a href="https://github.com/Utsob-Bin-Bari">
             <Github color="var(--orange)" size={"3rem"} />
           </a>
-          <a href="https://www.linkedin.com/in/utsob-bin-bari-7106a3309/">
+          <a href="https://www.linkedin.com/in/md-utsob-bin-bari-7106a3309/">
             <LinkedIn color="var(--orange)" size={"3rem"} />
           </a>
           <a href="https://wa.me/+8801316312208">

@@ -51,7 +51,7 @@ const roles = [
     id: "educell",
     company: "Educell (edtech startup)",
     title: "Co-founder",
-    period: "2023 – 2024 · part-time, then full-time",
+    period: "February 2023 – February 2025 · part-time, then full-time",
     summary:
       "Co-founded an edtech platform where students find teachers, get per-question answers from human teachers and buy study material: React Native app, React web and a Spring Boot, later Express, backend.",
     points: [
