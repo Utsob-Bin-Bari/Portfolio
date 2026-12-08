@@ -40,7 +40,7 @@ const OtherSkills = () => {
       review2:
         "3 years of competitive programming",
       review3:
-        "Has deep knowledge of Data Structures & Algorithms",
+        "750+ problems solved; CodeChef 1655, Codeforces max 1287",
     },
     {
       img: language,
@@ -55,8 +55,6 @@ const OtherSkills = () => {
         "People Management",
       review2:
         "Served as mess manager of Titumir Hall, serving 450 students",
-      review3:
-        "Familiar with corporate environment",
     },
     {
       img: volleyBall,

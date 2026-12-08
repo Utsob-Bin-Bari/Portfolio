@@ -37,10 +37,10 @@ const DSA = () => {
   return (
     <div className="dsa" id="DSA">
       <div className="design">
-        <span style={{ color: darkMode ? "white" : "" }}>Highly efficient in</span>
+        <span style={{ color: darkMode ? "white" : "" }}>Grounded in</span>
         <span>Data Structure & Algorithms</span>
         <span>
-          Three years of competitive programming built a high proficiency in data structures
+          Three years of competitive programming built a solid grounding in data structures
           and algorithms — 200+ problems solved on LeetCode and 750+ across all platforms
           combined. That grounding is what lets me reach for a cheaper alternative when a
           screen drops frames or a list re-renders more than it needs to.

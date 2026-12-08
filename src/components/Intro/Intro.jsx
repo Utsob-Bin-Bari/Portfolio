@@ -31,8 +31,9 @@ const Intro = () => {
           <span>
             React Native engineer specialising in cross-platform mobile applications —
             end-to-end ownership from design implementation through development,
-            optimisation, CI/CD and store release. Shipped production apps across
-            fintech, edtech, e-commerce and live sports streaming.
+            optimisation, CI/CD and store release. Apps live on the App Store and
+            Google Play in edtech, live sports streaming and services marketplaces;
+            now rebuilding a cross-border remittance app.
           </span>
         </div>
         <ScrollLink to="contact">

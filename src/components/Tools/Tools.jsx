@@ -34,7 +34,7 @@ const Tools = () => {
       <div className="t-left">
         <div className="design">
           <span style={{ color: darkMode ? "white" : "" }}>
-             Highly proficient in utilizing
+             Tools I use for
           </span>
           <span>Development &amp; Release Tools</span>
           <span>
@@ -46,7 +46,11 @@ const Tools = () => {
             <br />
             Messaging - Firebase Cloud Messaging &amp; Notifee
             <br />
-            Testing Tools - Postman &amp; Insomnia
+            Testing - Vitest, Jest &amp; React Native Testing Library
+            <br />
+            Crash Reporting &amp; Analytics - Firebase Crashlytics &amp; Analytics
+            <br />
+            API Tools - Postman &amp; Insomnia
             <br />
             Version Control - Git &amp; Sourcetree
             <br/>

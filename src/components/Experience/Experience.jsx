@@ -8,19 +8,19 @@ const Experience = () => {
   return (
     <div className="experience" id='experience'>
       <div className="achievement">
-        <div className="circle" style={{color: darkMode?'var(--orange)':''}}>5</div>
-        <span  style={{color: darkMode?'white':''}}>Production </span>
-        <span>Mobile Apps</span>
+        <div className="circle" style={{color: darkMode?'var(--orange)':''}}>3</div>
+        <span  style={{color: darkMode?'white':''}}>Apps Live </span>
+        <span>on the Stores</span>
       </div>
       <div className="achievement">
         <div className="circle" style={{color: darkMode?'var(--orange)':''}}>3</div>
-        <span  style={{color: darkMode?'white':''}}>Product </span>
-        <span>Companies</span>
+        <span  style={{color: darkMode?'white':''}}>Companies</span>
+        <span>Since 2025</span>
       </div>
       <div className="achievement">
-        <div className="circle" style={{color: darkMode?'var(--orange)':''}}>50K+</div>
-        <span  style={{color: darkMode?'white':''}}>User Product </span>
-        <span>Rebuilding</span>
+        <div className="circle" style={{color: darkMode?'var(--orange)':''}}>~20K</div>
+        <span  style={{color: darkMode?'white':''}}>UK Users of the App </span>
+        <span>I'm Rebuilding</span>
       </div>
       <div className="achievement">
         <div className="circle" style={{color: darkMode?'var(--orange)':''}}>750+</div>

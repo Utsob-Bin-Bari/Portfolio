@@ -31,8 +31,8 @@ const CP = () => {
   return (
     <div className="cp" id="CP">
       <div className="cp-achievement">
-        <div className="cp-circle" style={{color: darkMode ? 'var(--orange)' : ''}}>3+</div>
-        <span style={{color: darkMode ? 'white' : ''}}>Years: 2022-2024</span>
+        <div className="cp-circle" style={{color: darkMode ? 'var(--orange)' : ''}}>3</div>
+        <span style={{color: darkMode ? 'white' : ''}}>Years: 2022–2024</span>
         <span className="cp-weight">Competitive</span>
         <span className="cp-weight">Programming</span>
       </div>

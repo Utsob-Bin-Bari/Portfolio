@@ -26,6 +26,7 @@ const Footer = () => {
         <a className="f-link" href="tel:+8801316312208">
           Mobile: +8801316-312208
         </a>
+        <span className="f-link">Dhaka, Bangladesh (UTC+6) · Open to remote work: UK/EU hours and US East Coast mornings</span>
         <div className="f-icons">
           <a href="https://www.instagram.com/10_utsob?igsh=MWhscms4ZXhueTg0bw%3D%3D&utm_source=qr">
           <Insta color="white" size={"3rem"} />

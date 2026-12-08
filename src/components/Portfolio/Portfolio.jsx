@@ -29,9 +29,11 @@ const projects = [
     shots: [sonalipay1, sonalipay2, sonalipay3],
     stack: ["React Native", "Expo", "TypeScript", "Reanimated"],
     points: [
-      "Full ground-up rebuild of a live production application serving 50,000+ active users, preserving continuity under financial-services constraints.",
-      "Banking-grade session security — access tokens held in memory only, a startup gate blocking jailbroken and rooted devices, screen-capture guard, biometric unlock and remote device revocation.",
-      "Tiered KYC with document capture and liveness detection, and 8-language internationalisation with per-script font resolution.",
+      "Ground-up rebuild, not yet launched, of a UK remittance app whose current version serves about 20,000 users; launching across the UK and six EEA countries.",
+      "5–10 builds a week to separate QA and UAT groups, each with its own environment, through automated EAS Workflows.",
+      "Moved the mobile test suite from Jest to Vitest — 400+ test files with React Native Testing Library; consent-gated Firebase Analytics and PII-free Crashlytics crash reports.",
+      "Hardened session security — device attestation (App Attest / Play Integrity), rooted and jailbroken-device gating, biometric unlock and remote device revocation.",
+      "Automated e-KYC with document capture and liveness detection, and 8-language internationalisation with per-script font resolution.",
     ],
     links: [],
   },
@@ -83,12 +85,12 @@ const projects = [
     name: "Taraa",
     slug: "taraa",
     tagline: "AI-First EduTech",
-    company: "Scaledex — a concern of Fiber@Home",
+    company: "Scaledex (Fiber@Home)",
     status: "Live on Android",
     shots: [taraa1, taraa2, taraa3],
     stack: ["React Native", "Expo", "100ms SDK", "Socket.io"],
     points: [
-      "Token-by-token streaming of AI responses delivered as webhook chunks, with client-side buffering, ordering and paced incremental rendering.",
+      "Token-by-token streaming of AI responses, with client-side buffering, ordering and paced incremental rendering.",
       "100ms SDK for real-time video sessions with custom interactive whiteboard functionality.",
       "Socket.io for real-time messaging and data synchronisation, plus AI-driven personalised study plans.",
     ],
@@ -124,7 +126,7 @@ const Portfolio = () => {
     <div className="portfolio" id="portfolio">
       <div className="pj-heading">
         <span style={{ color: darkMode ? "white" : "" }}>Applications I have</span>
-        <span>Shipped</span>
+        <span>Built</span>
       </div>
 
       <div className="pj-list">
