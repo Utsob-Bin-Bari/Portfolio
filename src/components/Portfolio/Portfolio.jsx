@@ -32,6 +32,7 @@ const projects = [
       "Ground-up rebuild, not yet launched, of a UK remittance app whose current version serves about 20,000 users; launching across the UK and six EEA countries.",
       "5–10 builds a week to separate QA and UAT groups, each with its own environment, through automated EAS Workflows.",
       "Moved the mobile test suite from Jest to Vitest — 400+ test files with React Native Testing Library; consent-gated Firebase Analytics and PII-free Crashlytics crash reports.",
+      "Upgraded to Expo SDK 58 and React Native 0.88 on the New Architecture — diagnosed release-only crashes: R8 stripping native modules on Android, and a precompiled-module ABI mismatch on iOS.",
       "Hardened session security — device attestation (App Attest / Play Integrity), rooted and jailbroken-device gating, biometric unlock and remote device revocation.",
       "Automated e-KYC with document capture and liveness detection, and 8-language internationalisation with per-script font resolution.",
     ],
