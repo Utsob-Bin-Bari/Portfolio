@@ -19,8 +19,8 @@ const Experience = () => {
       </div>
       <div className="achievement">
         <div className="circle" style={{color: darkMode?'var(--orange)':''}}>20K+</div>
-        <span  style={{color: darkMode?'white':''}}>UK Users </span>
-        <span>App Rebuild</span>
+        <span  style={{color: darkMode?'white':''}}>UK Users of the App </span>
+        <span>I'm Rebuilding</span>
       </div>
       <div className="achievement">
         <div className="circle" style={{color: darkMode?'var(--orange)':''}}>750+</div>

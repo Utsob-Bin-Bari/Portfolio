@@ -15,12 +15,12 @@ const roles = [
       "Delivered Conected (iOS & Android) and Corrigan Sports (iOS) to production.",
       "Standardised EAS Build, Submit and OTA workflows, environment and build profiles, and release automation so new apps start from a deployable baseline.",
       "Serve as the team's reference for design, animation and motion work.",
-      "Rebuilding a live remittance application with 20,000+ users in the UK for launch across seven European countries, shipping 5–10 builds a week to separate QA and UAT groups through automated EAS Workflows.",
+      "Rebuilding a UK remittance app whose current version serves 20,000+ users, for launch across the UK and six EEA countries; shipping 5–10 builds a week to separate QA and UAT groups through automated EAS Workflows.",
     ],
   },
   {
     id: "scaledex",
-    company: "Scaledex — a concern of Fiber@Home",
+    company: "Scaledex (Fiber@Home)",
     title: "Full Stack React Native Developer",
     period: "June 2025 – December 2025",
     summary:
@@ -49,7 +49,7 @@ const roles = [
   },
   {
     id: "educell",
-    company: "Educell — an edtech startup",
+    company: "Educell (edtech startup)",
     title: "Co-founder",
     period: "2023 – 2024",
     summary:
