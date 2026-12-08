@@ -1,14 +1,21 @@
-# Portfolio
+# Portfolio: Md. Utsob Bin Bari
 
-A single-page personal portfolio built with React. Dark/light theme, smooth-scroll navigation, animated sections, and a working contact form.
+Live: **[utsobbinbariportfolio.netlify.app](https://utsobbinbariportfolio.netlify.app)**
 
-**Stack:** React 18 · Create React App · Framer Motion · Swiper · react-scroll · EmailJS
+My portfolio as a Software Engineer (React Native): the apps I've shipped to the App Store and Google Play, what I built in each, my work history, stack and CV.
+
+- **Readable without JavaScript.** After the React build, Puppeteer renders the page and writes the result into `build/index.html`, so recruiters' tools, search engines and link previews get the full text, not an empty shell ([scripts/prerender.js](scripts/prerender.js)).
+- **Link previews.** Open Graph and Twitter tags, a 1200×627 preview card ([public/og-image.png](public/og-image.png)) and schema.org `Person` data in [public/index.html](public/index.html).
+- **CV from source.** The CV is HTML ([cv/Utsob_Bin_Bari_CV.html](cv/Utsob_Bin_Bari_CV.html)) printed to PDF by Puppeteer with `yarn cv`, so the CV and the site share one set of facts.
+- **Deep links** to every section, job and project, a dark/light theme, and a contact form that falls back to `mailto:` when the mail provider fails.
+
+**Stack:** React 18 · Create React App · Framer Motion · Swiper · react-scroll · EmailJS · Puppeteer (pre-render and CV) · Netlify
 
 ---
 
 ## Getting Started
 
-Requires [Node.js](https://nodejs.org) 16 or newer.
+Requires [Node.js](https://nodejs.org) 22 (the version Netlify builds with).
 
 ```bash
 git clone https://github.com/Utsob-Bin-Bari/Portfolio.git
@@ -26,7 +33,8 @@ The app opens at [http://localhost:3000](http://localhost:3000) and reloads on s
 | Command | What it does |
 | --- | --- |
 | `yarn start` | Start the dev server on port 3000 |
-| `yarn build` | Build a production bundle into `build/` |
+| `yarn build` | Build into `build/`, then pre-render the page to static HTML |
+| `yarn cv` | Print `cv/Utsob_Bin_Bari_CV.html` to the PDF the site links to |
 | `yarn test` | Run tests in watch mode |
 
 ## Project Structure
@@ -51,7 +59,7 @@ src/
 
 Every section is a self-contained folder, so you can edit or remove one without touching the others.
 
-## Making It Yours
+## Where the content lives
 
 Each item below lives in a single file — edit the text and images directly, no config needed.
 
@@ -60,13 +68,14 @@ Each item below lives in a single file — edit the text and images directly, no
 | Name, tagline, social links | [src/components/Intro/Intro.jsx](src/components/Intro/Intro.jsx) |
 | Headline stats (the four circles) | [src/components/Experience/Experience.jsx](src/components/Experience/Experience.jsx) |
 | Areas of expertise, CV download | [src/components/Expertise/Expertise.jsx](src/components/Expertise/Expertise.jsx) |
+| CV text | [cv/Utsob_Bin_Bari_CV.html](cv/Utsob_Bin_Bari_CV.html), then `yarn cv` (keep it to 2 pages) |
 | Work history / roles | [src/components/Work/Work.jsx](src/components/Work/Work.jsx) — edit the `roles` array |
 | Projects showcase | [src/components/Portfolio/Portfolio.jsx](src/components/Portfolio/Portfolio.jsx) — edit the `projects` array |
 | Skills and tools | [Skills.jsx](src/components/Skills/Skills.jsx), [OtherSkils.jsx](src/components/OtherSkills/OtherSkils.jsx), [Tools.jsx](src/components/Tools/Tools.jsx) |
 | DSA topics and contest ratings | [DSA.jsx](src/components/DSA/DSA.jsx), [CP.jsx](src/components/CP/CP.jsx) |
 | Education | [src/components/Education/Education.jsx](src/components/Education/Education.jsx) |
 | Contact form | [src/components/Contact/Contact.jsx](src/components/Contact/Contact.jsx) |
-| Page title, description, OG tags | [public/index.html](public/index.html) |
+| Page title, description, OG tags, preview image | [public/index.html](public/index.html), [public/og-image.png](public/og-image.png) |
 | Colors and theme variables | [src/App.css](src/App.css) |
 
 To add, remove, or reorder sections, edit the JSX in [src/App.js](src/App.js).
@@ -74,7 +83,7 @@ To add, remove, or reorder sections, edit the JSX in [src/App.js](src/App.js).
 Drop new images into the matching [src/img/](src/img/) subfolder and import them at the top of the component
 that uses them. **All raster images are WebP** — logos and flat-colour icons are encoded losslessly
 (pixel-identical to the source PNG, but smaller), photographs at quality 80. Icons that are genuinely
-vector stay `.svg`; do not convert those. Replace the CV at [src/components/Expertise/Utsob_Bin_Bari_CV.pdf](src/components/Expertise/Utsob_Bin_Bari_CV.pdf) with your own — keep the filename and no code change is needed.
+vector stay `.svg`; do not convert those.
 
 ### Project screenshots
 
@@ -111,12 +120,12 @@ Change the height in one place (`--shot-h`, including the mobile override) and b
 
 ## Shareable Links
 
-Every link below opens the page scrolled to that part. The menu also updates the address bar as you click, and each project card has a **Copy link** button.
+Every link below opens the page scrolled to that part. The menu also updates the address bar as you click, and each project name has a copy-link icon.
 
 | Part | Link |
 |---|---|
 | Expertise | `https://utsobbinbariportfolio.netlify.app/#expertise` |
-| Work history | `/#work`, and per job: `/#tulip-tech`, `/#scaledex`, `/#vista-systech` |
+| Work history | `/#work`, and per job: `/#tulip-tech`, `/#scaledex`, `/#vista-systech`, `/#educell` |
 | Projects | `/#projects`, and per project: `/#sonalipay`, `/#conected`, `/#corrigan-sports`, `/#taraa`, `/#evocart` |
 | Skills, tools | `/#skills`, `/#other-skills`, `/#tools` |
 | DSA, contests | `/#dsa`, `/#contest` |
@@ -139,8 +148,7 @@ The form sends mail through [EmailJS](https://www.emailjs.com) — no backend re
    REACT_APP_EMAILJS_PUBLIC_KEY=...
    ```
 
-   The EmailJS public key is designed to be client-side, so committing it is fine. Until you point
-   these at your own account, submissions go to the original owner's EmailJS account.
+   The EmailJS public key is designed to be client-side, so committing it is fine.
 
 ### If the form stops sending
 
@@ -180,9 +188,10 @@ connection no longer loses messages silently.
 
 `yarn build` produces a static `build/` folder that any static host will serve.
 
-- **Vercel / Netlify** — connect the repo. Build command `yarn build`, output directory `build`.
-- **GitHub Pages** — add `"homepage": "https://<user>.github.io/<repo>"` to `package.json`, install `gh-pages`, then publish the `build` folder.
+Netlify builds every push ([netlify.toml](netlify.toml): `npm run build`, publish `build`, Node 22). The `development` branch deploys to a preview site; `main` is the live site.
+
+Puppeteer's Chrome is cached in `node_modules/.cache/puppeteer` ([.puppeteerrc.cjs](.puppeteerrc.cjs)) because Netlify caches `node_modules` between builds but not `~/.cache`.
 
 ## License
 
-Free to use as a starting point for your own portfolio. Please swap out the personal content, photos, and project images before publishing.
+The code is free to reuse. The personal content, photos, CV and project images are mine; replace them in your own copy.
