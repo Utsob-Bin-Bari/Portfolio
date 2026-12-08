@@ -53,7 +53,7 @@ const roles = [
     title: "Co-founder",
     period: "February 2023 – February 2025 · part-time, then full-time",
     summary:
-      "Co-founded an edtech platform where students find teachers, get per-question answers from human teachers and buy study material: React Native app, React web and a Spring Boot, later Express, backend.",
+      "Co-founded an edtech platform where students find teachers, get per-question answers from human teachers and buy study material. Built its React Native app; the platform also had a React web app and a Spring Boot, later Express, backend.",
     points: [
       "Wound down when AI tutoring made paid human answers uneconomical.",
     ],
