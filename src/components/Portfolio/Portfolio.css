@@ -144,21 +144,21 @@
 }
 
 .pj-copy {
-  margin-left: auto;
+  vertical-align: super;
+  margin-left: 0.15rem;
+  padding: 0.1rem;
+  line-height: 0;
   color: var(--orange);
   background: transparent;
-  border: 1px solid var(--orange);
-  border-radius: 20px;
-  font-size: 12px;
-  font-weight: bold;
-  padding: 0.25rem 0.7rem;
+  border: 0;
+  border-radius: 4px;
   cursor: pointer;
-  white-space: nowrap;
+  opacity: 0.7;
 }
 
-.pj-copy:hover {
-  color: white;
-  background: var(--orange);
+.pj-copy:hover,
+.pj-copy:focus-visible {
+  opacity: 1;
 }
 
 .pj-tagline {

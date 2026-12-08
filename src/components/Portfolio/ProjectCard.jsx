@@ -3,6 +3,8 @@ import { Swiper, SwiperSlide } from "swiper/react";
 import { Pagination } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/pagination";
+import CopyIcon from "@iconscout/react-unicons/icons/uil-copy";
+import CheckIcon from "@iconscout/react-unicons/icons/uil-check";
 
 const Shot = ({ src, index, name, darkMode }) => {
   const [failed, setFailed] = useState(false);
@@ -31,7 +33,7 @@ const Shot = ({ src, index, name, darkMode }) => {
   );
 };
 
-const CopyLink = ({ slug }) => {
+const CopyLink = ({ slug, name }) => {
   const [copied, setCopied] = useState(false);
 
   useEffect(() => {
@@ -49,8 +51,14 @@ const CopyLink = ({ slug }) => {
   };
 
   return (
-    <button type="button" className="pj-copy" onClick={copy}>
-      {copied ? "Copied" : "Copy link"}
+    <button
+      type="button"
+      className="pj-copy"
+      onClick={copy}
+      aria-label={copied ? "Link copied" : `Copy link to ${name}`}
+      title={copied ? "Copied" : "Copy link"}
+    >
+      {copied ? <CheckIcon size="16" /> : <CopyIcon size="16" />}
     </button>
   );
 };
@@ -92,9 +100,11 @@ const ProjectCard = ({ project, darkMode }) => {
 
       <div className="pj-body">
         <div className="pj-head">
-          <span className="pj-name">{name}</span>
+          <span className="pj-name">
+            {name}
+            <CopyLink slug={slug} name={name} />
+          </span>
           <span className="pj-status">{status}</span>
-          <CopyLink slug={slug} />
         </div>
         <span className="pj-tagline" style={{ color: darkMode ? "white" : "" }}>
           {tagline}
