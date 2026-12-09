@@ -34,9 +34,19 @@ const projects = [
       "Moved the mobile test suite from Jest to Vitest — 400+ test files with React Native Testing Library; consent-gated Firebase Analytics and PII-free Crashlytics crash reports.",
       "Upgraded to Expo SDK 58 and React Native 0.88 on the New Architecture — diagnosed release-only crashes: R8 stripping native modules on Android, and a precompiled-module ABI mismatch on iOS.",
       "Hardened session security — device attestation (App Attest / Play Integrity), rooted and jailbroken-device gating, biometric unlock and remote device revocation.",
+      "Shared API client with single-flight 401 refresh-and-replay, correlation IDs, maintenance-mode routing and session-expiry cache invalidation.",
       "Automated e-KYC with document capture and liveness detection, and 8-language internationalisation with per-script font resolution.",
     ],
-    links: [],
+    links: [
+      {
+        label: "Release-crash write-up",
+        url: "https://github.com/Utsob-Bin-Bari/expo-release-crash-notes",
+      },
+      {
+        label: "401 refresh client (open source)",
+        url: "https://github.com/Utsob-Bin-Bari/single-flight-auth-fetch",
+      },
+    ],
   },
   {
     name: "Conected",
