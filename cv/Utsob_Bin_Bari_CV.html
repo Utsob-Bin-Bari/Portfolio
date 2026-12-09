@@ -77,8 +77,8 @@
       <li><b>5–10 builds a week</b> to separate QA and UAT groups, each with its own environment, through automated EAS Workflows.</li>
       <li><b>Hardened session security</b>: device attestation (App Attest / Play Integrity), rooted and jailbroken-device gating, biometric unlock and remote device revocation.</li>
       <li><b>Moved the mobile test suite from Jest to Vitest</b>: 400+ test files with React Native Testing Library; consent-gated Firebase Analytics and PII-free Crashlytics crash reports.</li>
-      <li><b>Upgraded to Expo SDK 58 and React Native 0.88 on the New Architecture</b>; diagnosed <span class="nw">release-only</span> crashes: R8 stripping native modules on Android, and a <span class="nw">precompiled-module</span> ABI mismatch on iOS.</li>
-      <li>Shared API client with <b>single-flight 401 refresh-and-replay</b>, correlation IDs, maintenance-mode routing and <span class="nw">session-expiry</span> cache invalidation.</li>
+      <li><b>Upgraded to Expo SDK 58 and React Native 0.88 on the New Architecture</b>; diagnosed <span class="nw">release-only</span> crashes: R8 stripping native modules on Android, and a <span class="nw">precompiled-module</span> ABI mismatch on iOS (<a href="https://github.com/Utsob-Bin-Bari/expo-release-crash-notes">write-up</a>).</li>
+      <li>Shared API client with <b>single-flight 401 refresh-and-replay</b>, correlation IDs, maintenance-mode routing and <span class="nw">session-expiry</span> cache invalidation (<a href="https://github.com/Utsob-Bin-Bari/single-flight-auth-fetch">open-source version</a>).</li>
       <li><b>Automated e-KYC</b> with document capture and liveness detection, and <b><span class="nw">8-language</span> internationalisation (i18n)</b> with <span class="nw">per-script</span> font resolution.</li>
     </ul>
   </div>
